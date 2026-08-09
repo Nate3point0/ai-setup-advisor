@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-setup-advisor",
+  "version": "1.0.0",
+  "description": "Terminal-first guide to building a local AI stack on macOS with Ollama. Model curation, Apple Silicon optimization, CLI workflows, and API integration. No GUI required.",
+  "author": "Ceepeezee",
+  "license": "MIT"
+}
